@@ -1,147 +1,142 @@
 {
   "_how_to_update": "The 28th monthly task rewrites this file for the next month (matching that month's sowing calendar), adds the new photos to site/img, runs site-src/build.py and pushes. Keep wording in June's voice, British English, no hyphens.",
-  "month": "November",
+  "month": "December",
   "year": 2026,
-  "slug": "2026-11",
-  "intro": "The beds are going to sleep, but there's still plenty to get in the ground before the frosts set in properly.",
-  "quote": "Leave your parsnips in until after the first frost. The cold turns them sweet.",
+  "slug": "2026-12",
+  "intro": "Short days and a quiet plot, but there's still plenty to pick for Christmas dinner, and it's the best month for planning next year.",
+  "quote": "Pick sprouts from the bottom of the stalk up. The ones at the top keep growing.",
   "home_cards": [
     {
       "label": "Sow",
-      "text": "Broad beans",
-      "image": "nov-broad-beans.jpg",
+      "text": "Onion seed",
+      "image": "dec-onion-seed.jpg",
       "anchor": "sow"
     },
     {
       "label": "Plant",
-      "text": "Fruit bushes",
-      "image": "nov-fruit-bushes.jpg",
+      "text": "Fruit trees",
+      "image": "dec-fruit-trees.jpg",
       "anchor": "plant"
     },
     {
       "label": "Cook",
-      "text": "Roast parsnips",
-      "image": "nov-cook-sq.jpg",
+      "text": "Sprouts with chestnuts",
+      "image": "dec-cook-sq.jpg",
       "anchor": "cook"
     }
   ],
   "sow": [
     {
       "name": "Garlic",
-      "note": "Get every clove in this month. It needs the cold to split into a bulb.",
-      "image": "nov-garlic.jpg"
+      "note": "Last call. Get the final cloves in this week, tips just under the soil.",
+      "image": "dec-garlic.jpg"
     },
     {
-      "name": "Broad beans",
-      "note": "A hardy variety like Aquadulce, straight into the bed, for the earliest beans next spring.",
-      "image": "nov-broad-beans.jpg"
-    },
-    {
-      "name": "Onion sets",
-      "note": "Autumn sets, just the tips showing above the soil.",
-      "image": "nov-onion-sets.jpg"
+      "name": "Onion seed",
+      "note": "From late December, a module tray on a cool windowsill gives you big onions next summer.",
+      "image": "dec-onion-seed.jpg"
     },
     {
       "name": "Pea shoots",
-      "note": "A tray on the windowsill. You'll be cutting them in about two weeks.",
-      "image": "nov-pea-shoots.jpg"
+      "note": "A tray on the windowsill. They're slower in winter, so give them two or three weeks.",
+      "image": "dec-pea-shoots.jpg"
     }
   ],
   "plant": [
     {
-      "name": "Bare root fruit bushes",
-      "note": "Currants, gooseberries and raspberries are cheapest now, sold bare root.",
-      "image": "nov-fruit-bushes.jpg"
+      "name": "Fruit trees",
+      "note": "Bare root apples and pears go in now while they're asleep. Stake them well against the wind.",
+      "image": "dec-fruit-trees.jpg"
     },
     {
       "name": "Rhubarb",
-      "note": "Plant a crown with the buds just at soil level, then leave it alone for a year.",
-      "image": "nov-rhubarb.jpg"
+      "note": "Plant new crowns with the buds at soil level, or pop a bucket over an old one to force it.",
+      "image": "dec-rhubarb.jpg"
     }
   ],
   "pick": [
     {
-      "name": "Leeks",
-      "image": "nov-leeks.jpg"
+      "name": "Sprouts",
+      "image": "dec-sprouts.jpg"
     },
     {
       "name": "Parsnips",
-      "image": "nov-parsnips.jpg"
+      "image": "dec-parsnips.jpg"
     },
     {
-      "name": "Kale",
-      "image": "nov-kale.jpg"
+      "name": "Cabbage",
+      "image": "dec-cabbage.jpg"
     },
     {
-      "name": "Sprouts",
-      "image": "nov-sprouts.jpg"
+      "name": "Celeriac",
+      "image": "dec-celeriac.jpg"
     }
   ],
-  "pick_also": "cabbage, chard, celeriac and swede",
+  "pick_also": "leeks, kale, swede and chard",
   "jobs": [
-    "Plant garlic",
-    "Net kale and sprouts against pigeons",
-    "Mulch empty beds",
-    "Bag up fallen leaves for leaf mould",
-    "Lift pots onto bricks",
-    "Clean and oil your tools",
-    "Check bonfire piles for hedgehogs before lighting"
+    "Order your seeds for 2027",
+    "Prune apple and pear trees on a dry day",
+    "Mulch parsnips with straw so you can still dig in a frost",
+    "Check stored veg and apples for soft spots",
+    "Feed the birds and keep their water free of ice",
+    "Wash pots and seed trays ready for spring"
   ],
   "spaces": [
     {
       "key": "windowsill",
       "name": "Windowsill",
-      "tip": "A tray of pea shoots"
+      "tip": "Pea shoots and cress"
     },
     {
       "key": "patio",
       "name": "Patio",
-      "tip": "Garlic in a deep pot"
+      "tip": "Last garlic cloves in a deep pot"
     },
     {
       "key": "small-bed",
       "name": "Small bed",
-      "tip": "Garlic and broad beans"
+      "tip": "Mulch it and let it rest"
     },
     {
       "key": "allotment",
       "name": "Allotment",
-      "tip": "Bare root fruit bushes"
+      "tip": "Prune and plant fruit"
     }
   ],
   "recipe": {
-    "title": "Honey roast parsnips",
+    "title": "Sprouts with chestnuts",
     "serves": "Serves 4",
-    "image": "nov-recipe-parsnips.jpg",
+    "image": "dec-recipe-sprouts.jpg",
     "ingredients": [
-      "750g parsnips",
-      "2 tbsp oil",
-      "1 tbsp honey",
-      "A few sprigs of thyme",
+      "500g sprouts",
+      "180g cooked chestnuts",
+      "25g butter",
+      "1 tbsp oil",
+      "A squeeze of lemon",
       "Salt and pepper"
     ],
     "steps": [
-      "Cut the parsnips into long wedges and toss with the oil, salt and pepper.",
-      "Roast at 200°C (180°C fan) for 30 minutes, turning once.",
-      "Drizzle over the honey, add the thyme and roast 10 minutes more until sticky."
+      "Halve the sprouts and boil for 3 minutes, then drain well.",
+      "Fry them in the oil and butter, cut side down, for 5 minutes until browned.",
+      "Crumble in the chestnuts for 2 minutes, season, and finish with the lemon."
     ]
   },
-  "calendar_image": "calendar-2026-11.jpg",
+  "calendar_image": "calendar-2026-12.jpg",
   "videos": [
     {
-      "title": "How well do you know your garden wildlife?",
-      "url": "https://youtube.com/shorts/T5bqutcgaI0",
-      "image": "video-wildlife-quiz.jpg"
+      "title": "Happiness is cheaper than you think",
+      "url": "https://youtube.com/shorts/rQgSYGWmrjM",
+      "image": "video-happiness.jpg"
     },
     {
-      "title": "The scariest thing in your garden isn't the pumpkin",
-      "url": "https://youtube.com/shorts/wzGi6TvFIbU",
-      "image": "video-scariest-thing.jpg"
+      "title": "5 jobs before the next hard frost",
+      "url": "https://youtube.com/shorts/np4myArtlMg",
+      "image": "video-hard-frost-jobs.jpg"
     },
     {
-      "title": "Stop digging up your parsnips",
-      "url": "https://youtube.com/shorts/uFXLDhUXm0Q",
-      "image": "video-parsnips.jpg"
+      "title": "Stop doing this to your garden this winter",
+      "url": "https://youtube.com/shorts/ElWHEF9UWFg",
+      "image": "video-stop-doing-winter.jpg"
     }
   ]
 }
